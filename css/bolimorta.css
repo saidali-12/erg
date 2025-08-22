@@ -1,0 +1,111 @@
+.display{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+.menyu{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-left: 50px;
+}
+h2{
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 80px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    font-variant: small-caps;
+    
+
+
+}
+h3{
+    padding-top: 90px;
+    font-family: Roboto;
+    font-weight: 400px;
+    font-size: 18px;
+    opacity: 0.8;
+    line-height: 30px;
+    letter-spacing: 0px;
+
+}
+
+.sectionorqafon{
+    background-image: url(../img/Group\ 3615.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 600px;
+}
+
+.oqfon{
+    background-image: url(../img/Rectangle\ 116.png);
+    background-size: cover;
+}
+
+h4{
+    margin-top: 20px;
+    font-family: Roboto;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    font-variant: small-caps;
+    color: rgba(255, 255, 255, 1);
+}
+h5{
+    margin-top: 50px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0px;
+
+}
+.sectionoxiri{
+    padding: 50px;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.figure{position: absolute ;
+    width: 540px;
+    height: 490px;
+    opacity: 1;
+    top: 1170px;
+    left: 860px;
+}
+
+.qahva{
+    width:"400px";
+    height:"400px";
+
+
+     &:hover{
+        transform: scale( 1.2);
+        transition: all 300ms ease;
+    }
+
+
+    /* &:hover{
+        animation-name: qahva;  
+        transform: scale(1.5);
+    } */
+}
+
+/* @keyframes qahva {
+    0%{
+        transform: scale(1.1);
+    }
+
+    100%{
+        transform: scale(1.2);
+    }
+    
+} */
+

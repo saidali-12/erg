@@ -1,0 +1,41 @@
+.footercha{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background-color: rgba(243, 215, 183, 1);
+}
+.img{
+    display: block;
+    align-items: center;
+    justify-content: space-around;
+}
+.facebook{
+    margin-right: 50px;
+     &:hover{
+        transform: scale( 1.8);
+        transition: all 300ms ease;
+    }
+}
+.insta{
+    margin-left: 50px;
+     &:hover{
+        transform: scale( 1.8);
+        transition: all 300ms ease;
+    }
+}
+.twiter{
+     &:hover{
+        transform: scale( 1.8);
+        transition: all 300ms ease;
+    }
+}
+.list{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    font-size: 16px;
+    opacity: 0.5;
+    align-items: center;
+
+}
